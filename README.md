@@ -53,22 +53,20 @@ python todo_app.py
 
 ## Screenshot
 
-> *(Add a screenshot of your running app here)*
+> *<img width="959" height="498" alt="image" src="https://github.com/user-attachments/assets/babeeb90-5660-4e96-b99b-c171dfa7a7e3" />
+(Add a screenshot of your running app here)*
 
 ## Project Structure
 
 ```
 todo-list-app/
-├── todo_app.py   # Main application
+├── pythonrepository.py   # Main application
 └── README.md     # Project documentation
 ```
 
 ## Author
 
-**Your Name**  
-First Year — Python Programming Mini Project  
-[Your College Name]
+vaka lakshmi geeta sree  
+First Year — to do list and remainders
 
-## License
 
-This project is for educational purposes.
